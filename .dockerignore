@@ -1,0 +1,8 @@
+.git
+.DS_Store
+node_modules
+Backend/node_modules
+Frontend/node_modules
+Backend/uploads
+Frontend/dist
+**/.env
